@@ -1,53 +1,50 @@
-# Alifio25
-
-![alifio25](image/github-header-banner.png)
-
-## 💻 Tech Stack
-
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white)
-
-## 📊 GitHub Stats
-
-![GitHub statistics](https://github-readme-stats.vercel.app/api?username=alifio25&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
-
-![GitHub contribution streak](https://nirzak-streak-stats.vercel.app/?user=alifio25&theme=dark&hide_border=false)
-
-![Most used programming languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alifio25&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🔝 Top Contributed Repo
-
-![Top contributed repositories](https://github-contributor-stats.vercel.app/api?username=alifio25&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![Profile visit count](https://visitcount.itsvg.in/api?id=alifio25&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- ✨ Typing Animation
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=1000&lines=Hi+%F0%9F%91%8B%2C+I'm+Alifio%20Eren%20Atmaja;college%20student%20%E2%94%82%20Newbie%20Progammer;Welcome+to+my+GitHub+profile!" alt="Typing SVG" width="100%" />
+  <img src="./image/profile-banner.svg" alt="Alifio Eren Atmaja banner" width="100%" />
 </p>
 
-<p align="left"> 
-  <img src="https://komarev.com/ghpvc/?username=alifio25&label=Profile%20views&color=0e75b6&style=flat" alt="alifio25" /> 
+<p align="center">
+  🎓 Mahasiswa Teknik Informatika | 💻 Newbie Programmer | 📚 Always Learning
 </p>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://github.com/alifio25" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="github" height="30" width="40" /></a>
-<a href="https://www.instagram.com/alifio_25" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="instagram" height="30" width="40" /></a>
-<a href="alifioeren" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="discord" height="30" width="40" /></a>
-<a href="www.linkedin.com/in/alifio-eren-atmaja-08a82b332" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://www.instagram.com/alifio_25"><img src="https://img.shields.io/badge/Instagram-111827?style=flat-square&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
+  <a href="https://www.linkedin.com/in/alifio-eren-atmaja-08a82b332"><img src="https://img.shields.io/badge/LinkedIn-111827?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
 </p>
 
-### Languages and Tools:
-![VS Code](https://img.shields.io/badge/VS_Code-%23007ACC?style=for-the-badge&logo=vscode&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-%23007ACC?style=for-the-badge&logo=mysql&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-%23007ACC?style=for-the-badge&logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-%23007ACC?style=for-the-badge&logo=python&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-%23007ACC?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-%23007ACC?style=for-the-badge&logo=css3&logoColor=white) 
+## Tech Stack
 
-<h3 align="left">📊 GitHub Stats:</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-111827?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-111827?style=for-the-badge&logo=css&logoColor=1572B6" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/MySQL-111827?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_Code-111827?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" alt="VS Code" />
+</p>
+
+## Currently Building
+
+Belajar web development dan pengolahan citra digital lewat tugas-tugas kuliah.
+
+## GitHub Statistics
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://nirzak-streak-stats.vercel.app/?user=alifio25&theme=dark&hide_border=true" width="100%" alt="GitHub contribution streak" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=alifio25&theme=dark&hide_border=true" width="100%" alt="GitHub statistics" />
+    </td>
+  </tr>
+</table>
+
 <p>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=alifio25&show_icons=true&locale=en" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs?username=alifio25&show_icons=true&locale=en&layout=compact" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alifio25/alifio25/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alifio25/alifio25/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/alifio25/alifio25/output/github-snake-dark.svg" alt="Contribution graph" width="100%" />
+  </picture>
 </p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=alifio25&" alt="alifio25" />
-</p>
- -->
