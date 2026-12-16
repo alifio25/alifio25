@@ -33,7 +33,7 @@ Belajar web development dan pengolahan citra digital lewat tugas-tugas kuliah.
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="https://nirzak-streak-stats.vercel.app/?user=alifio25&theme=dark&hide_border=true" width="100%" alt="GitHub contribution streak" />
+      <img src="https://streak-stats.demolab.com/?user=alifio25&theme=dark&hide_border=true" width="100%" alt="GitHub contribution streak" />
     </td>
     <td width="50%" align="center">
       <img src="https://github-readme-stats.vercel.app/api?username=alifio25&theme=dark&hide_border=true" width="100%" alt="GitHub statistics" />
