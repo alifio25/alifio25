@@ -43,8 +43,7 @@ Belajar web development dan pengolahan citra digital lewat tugas-tugas kuliah.
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alifio25/alifio25/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alifio25/alifio25/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/alifio25/alifio25/output/github-snake-dark.svg" alt="Contribution graph" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alifio25/alifio25/output/asteroids.svg">
+    <img src="https://raw.githubusercontent.com/alifio25/alifio25/output/asteroids-light.svg" width="100%" alt="Asteroids di grafik kontribusi">
   </picture>
 </p>
