@@ -3,12 +3,15 @@
 </p>
 
 <p align="center">
-  🎓 Mahasiswa Teknik Informatika | 💻 Newbie Programmer | 📚 Always Learning
+  Informatics Engineering Student | Newbie | Always Learning
 </p>
 
+## Contact
+
 <p align="center">
-  <a href="https://www.instagram.com/alifio_25"><img src="https://img.shields.io/badge/Instagram-111827?style=flat-square&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
-  <a href="https://www.linkedin.com/in/alifio-eren-atmaja-08a82b332"><img src="https://img.shields.io/badge/LinkedIn-111827?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/alifio_25"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" /></a>
+  <a href="https://www.linkedin.com/in/alifio-eren-atmaja-08a82b332"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
+  <a href="https://discord.com/users/706780914482413581"><img src="https://skillicons.dev/icons?i=discord" alt="Discord" /></a>
 </p>
 
 ## Tech Stack
@@ -16,10 +19,6 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,py,mysql,git,github,vscode" alt="Tech Stack" />
 </p>
-
-## Currently Building
-
-Belajar web development dan pengolahan citra digital lewat tugas-tugas kuliah.
 
 ## GitHub Statistics
 
