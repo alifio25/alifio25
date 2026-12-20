@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=supabase,mysql,git,github,vscode" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=supabase,vercel,mysql,git,github,vscode" alt="Tools" />
 </p>
 
 ## GitHub Statistics
