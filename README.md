@@ -9,6 +9,7 @@
 ## Contact
 
 <p align="center">
+  <a href="mailto:erenlebong@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" /></a>
   <a href="https://www.instagram.com/alifio_25"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" /></a>
   <a href="https://www.linkedin.com/in/alifio-eren-atmaja-08a82b332"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
   <a href="https://discord.com/users/706780914482413581"><img src="https://skillicons.dev/icons?i=discord" alt="Discord" /></a>
