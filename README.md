@@ -18,7 +18,7 @@
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,py,tailwind,nodejs,nextjs" alt="Languages and Frameworks" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,py,php,typescript,tailwind,nodejs,nextjs" alt="Languages and Frameworks" />
 </p>
 
 <p align="center">
