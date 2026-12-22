@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./image/github-profile-banner.svg" alt="Alifio Eren Atmaja profile banner" width="100%" />
+  <img src="./image/github-profile-update.svg" alt="Alifio Eren Atmaja profile banner" width="100%" />
 </p>
 
 <p align="center">
